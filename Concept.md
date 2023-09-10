@@ -7,5 +7,5 @@
 ###### ( insert text )
 
 ##### Example 
-###### ( insert image)
+###### ( insert image and text)
 
